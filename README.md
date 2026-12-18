@@ -7,7 +7,19 @@ Lesotho Services is a digital platform designed to connect local service provide
 ## Live Demonstration
 
 [Visit the Lesotho Services Demo](https://ls-services-demo.kmoalosi480.chatgpt.site/)
+## Website Preview
 
+### Desktop
+
+![Lesotho Services desktop preview](screenshots/desktop-full-page.png)
+
+### Mobile
+
+![Mobile homepage – top](screenshots/mobile-top.png)
+
+![Mobile homepage – middle](screenshots/mobile-middle.png)
+
+![Mobile homepage – bottom](screenshots/mobile-bottom.png)
 ## Features
 
 - Local services directory
